@@ -1,0 +1,6 @@
+@NOVA.Api_HostAddress = http://localhost:5231
+
+GET {{NOVA.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

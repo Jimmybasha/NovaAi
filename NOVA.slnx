@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NOVA.Api/NOVA.Api.csproj" />
+    <Project Path="src/NOVA.Application/NOVA.Application.csproj" />
+    <Project Path="src/NOVA.Domain/NOVA.Domain.csproj" />
+    <Project Path="src/NOVA.Infrastructure/NOVA.Infrastructure.csproj" />
+  </Folder>
+</Solution>
